@@ -1,15 +1,19 @@
-<h1 align="center">Hi 👋, I'm Intercept</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# Hello, I'm Intercept but i also go by Daisy (after the Battleye driver BEDaisy).
+- I am interested in AI Engineering, Reverse Engineering, Cheat Development for game engines such as Unity & Unreal Engine, etc.
+- I'm from Canada 🍁
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=daisy5699&label=Profile%20views&color=0e75b6&style=flat" alt="daisy5699" /> </p>
+# My Projects
+- Divinity Apex Legends
+- Aurelia Operation Harsh Doorstop
+- Aurelia One Armed Robber
+- Aurelia Driver
+- HyperVM (Private) Driver & Emulator for EAC, Battleye
+- Chaos Fortnite
+- Chaos Rainbow Six Siege
+Those are some of my projects, some public and some private.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=daisy5699" alt="daisy5699" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+# Skills
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,cs,lua" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/assembly/assembly-original.svg" width="50" height="50" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=daisy5699&show_icons=true&locale=en&layout=compact" alt="daisy5699" /></p>
